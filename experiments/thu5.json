@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu3, chỉ lấy ảnh mô phỏng ban ngày vì ảnh thật đều chụp ban ngày; kỳ vọng ánh sáng gần hơn thì AP50 thật tăng.",
+  "real": 1,
+  "synth": {"count": 100, "night": 0},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

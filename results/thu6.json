@@ -1,0 +1,86 @@
+{
+  "name": "thu6",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu4, chỉ tăng imgsz từ 480 lên 640: người và xe ở xa chỉ cao 20-35 pixel nên kỳ vọng ảnh lớn hơn giúp tìm được.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_car": 3,
+      "paste_person": 4
+    },
+    "iterations": 400,
+    "imgsz": 640,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 535,
+  "labels": "869c7ebc99f7",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 13,
+        "fp": 10,
+        "ap50": 48.6,
+        "recall": 48.1,
+        "precision": 56.5
+      },
+      "car": {
+        "support": 112,
+        "tp": 83,
+        "fp": 18,
+        "ap50": 78.8,
+        "recall": 74.1,
+        "precision": 82.2
+      },
+      "all": {
+        "support": 139,
+        "tp": 96,
+        "fp": 28,
+        "ap50": 63.7,
+        "recall": 69.1,
+        "precision": 77.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

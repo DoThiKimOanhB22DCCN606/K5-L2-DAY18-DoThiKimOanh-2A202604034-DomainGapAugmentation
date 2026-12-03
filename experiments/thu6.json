@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, chỉ tăng imgsz từ 480 lên 640: người và xe ở xa chỉ cao 20-35 pixel nên kỳ vọng ảnh lớn hơn giúp tìm được.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {"copies": 1, "apply_to": "real", "paste_car": 3, "paste_person": 4},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

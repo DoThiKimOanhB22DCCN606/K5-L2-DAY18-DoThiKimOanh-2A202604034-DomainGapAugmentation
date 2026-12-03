@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu2, chỉ thêm lật ngang 0,5: đường phố gần đối xứng nên kỳ vọng AP50 thật tăng nhẹ mà box vẫn đúng.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

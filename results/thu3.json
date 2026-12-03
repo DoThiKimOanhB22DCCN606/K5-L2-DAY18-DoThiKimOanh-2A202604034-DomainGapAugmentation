@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu2, chỉ thêm lật ngang 0,5: đường phố gần đối xứng nên kỳ vọng AP50 thật tăng nhẹ mà box vẫn đúng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 304,
+  "labels": "869c7ebc99f7",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 6,
+        "fp": 10,
+        "ap50": 22.4,
+        "recall": 22.2,
+        "precision": 37.5
+      },
+      "car": {
+        "support": 112,
+        "tp": 78,
+        "fp": 10,
+        "ap50": 76.4,
+        "recall": 69.6,
+        "precision": 88.6
+      },
+      "all": {
+        "support": 139,
+        "tp": 84,
+        "fp": 20,
+        "ap50": 49.4,
+        "recall": 60.4,
+        "precision": 80.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.7,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}
